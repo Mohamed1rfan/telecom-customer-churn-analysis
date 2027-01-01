@@ -1,0 +1,31 @@
+rank,feature,raw_feature,coefficient,odds_ratio,abs_coefficient,direction
+1,InternetService_Fiber optic,InternetService,2.3983516907153466,11.005021743006301,2.3983516907153466,Increases churn odds
+2,MonthlyCharges,MonthlyCharges,-1.9723557409990407,0.13912871863659165,1.9723557409990407,Decreases churn odds
+3,Contract_Two year,Contract,-1.4459697862726677,0.2355175640690302,1.4459697862726677,Decreases churn odds
+4,tenure,tenure,-1.184544734832187,0.3058854067746893,1.184544734832187,Decreases churn odds
+5,MultipleLines_No phone service,MultipleLines,-1.1638893613721932,0.3122692878423646,1.1638893613721932,Decreases churn odds
+6,StreamingMovies_Yes,StreamingMovies,0.8923925506552268,2.4409627975990866,0.8923925506552268,Increases churn odds
+7,StreamingTV_Yes,StreamingTV,0.8669989067871279,2.3797582497457235,0.8669989067871279,Increases churn odds
+8,Contract_One year,Contract,-0.7282547134619071,0.4827507937438054,0.7282547134619071,Decreases churn odds
+9,MultipleLines_Yes,MultipleLines,0.5619736489285226,1.754131125133411,0.5619736489285226,Increases churn odds
+10,TotalCharges,TotalCharges,0.5204138167971514,1.6827238450323314,0.5204138167971514,Increases churn odds
+11,PaymentMethod_Electronic check,PaymentMethod,0.39834950117611284,1.4893644735893206,0.39834950117611284,Increases churn odds
+12,PhoneService_Yes,PhoneService,-0.39005632533939766,0.6770187401138932,0.39005632533939766,Decreases churn odds
+13,InternetService_No,InternetService,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+14,OnlineSecurity_No internet service,OnlineSecurity,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+15,StreamingMovies_No internet service,StreamingMovies,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+16,StreamingTV_No internet service,StreamingTV,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+17,TechSupport_No internet service,TechSupport,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+18,DeviceProtection_No internet service,DeviceProtection,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+19,OnlineBackup_No internet service,OnlineBackup,-0.35137823543812713,0.703717532602377,0.35137823543812713,Decreases churn odds
+20,PaperlessBilling_Yes,PaperlessBilling,0.332906491183284,1.3950168459961025,0.332906491183284,Increases churn odds
+21,DeviceProtection_Yes,DeviceProtection,0.2753319509994816,1.3169677710842413,0.2753319509994816,Increases churn odds
+22,Dependents_Yes,Dependents,-0.23048539485360367,0.794148033565823,0.23048539485360367,Decreases churn odds
+23,OnlineBackup_Yes,OnlineBackup,0.16183289704237255,1.175663768013011,0.16183289704237255,Increases churn odds
+24,SeniorCitizen_1,SeniorCitizen,0.15544046596172947,1.1681723879773809,0.15544046596172947,Increases churn odds
+25,OnlineSecurity_Yes,OnlineSecurity,-0.09948619352463345,0.9053024488181834,0.09948619352463345,Decreases churn odds
+26,PaymentMethod_Mailed check,PaymentMethod,0.05054411973252947,1.0518432693749928,0.05054411973252947,Increases churn odds
+27,gender_Male,gender,0.03359219686893118,1.0341627859019114,0.03359219686893118,Increases churn odds
+28,TechSupport_Yes,TechSupport,-0.0304912068155723,0.9699689611456761,0.0304912068155723,Decreases churn odds
+29,Partner_Yes,Partner,0.01960756630756955,1.0198010571952385,0.01960756630756955,Increases churn odds
+30,PaymentMethod_Credit card (automatic),PaymentMethod,7.174111047312994e-05,1.0000717436839281,7.174111047312994e-05,Increases churn odds

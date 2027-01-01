@@ -1,0 +1,7 @@
+# Normalise text files, but preserve exact bytes for the dataset and binary artifacts.
+# The dataset checksum (SHA-256) is verified on load and in the tests, so line-ending
+# conversion on checkout would break reproducibility on Windows.
+* text=auto
+*.csv -text
+*.joblib binary
+*.png binary

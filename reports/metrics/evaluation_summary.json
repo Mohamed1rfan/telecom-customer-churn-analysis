@@ -1,0 +1,281 @@
+{
+  "best_model_key": "random_forest",
+  "best_model_name": "Random Forest",
+  "random_state": 42,
+  "threshold_strategy": "Maximise F1-score on 5-fold out-of-fold training predictions; the test set is not used for tuning.",
+  "test_set": {
+    "rows": 1409,
+    "actual_churners": 374,
+    "actual_retained": 1035,
+    "churn_rate_pct": 26.544
+  },
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "threshold": 0.6,
+      "test_metrics": {
+        "threshold": 0.6,
+        "accuracy": 0.7629524485450674,
+        "precision": 0.5408163265306123,
+        "recall": 0.7085561497326203,
+        "f1_score": 0.6134259259259259,
+        "roc_auc": 0.8407889638068667,
+        "specificity": 0.782608695652174,
+        "balanced_accuracy": 0.745582422692397,
+        "predicted_churn_rate": 0.34776437189496096,
+        "tn": 810,
+        "fp": 225,
+        "fn": 109,
+        "tp": 265
+      },
+      "cv_roc_auc_mean": 0.8461959537729339,
+      "oof_roc_auc": 0.8457037673294489,
+      "best_params": {
+        "classifier__C": 10.0
+      }
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "threshold": 0.56,
+      "test_metrics": {
+        "threshold": 0.56,
+        "accuracy": 0.7721788502484032,
+        "precision": 0.5535353535353535,
+        "recall": 0.732620320855615,
+        "f1_score": 0.6306098964326813,
+        "roc_auc": 0.845181999018316,
+        "specificity": 0.7864734299516908,
+        "balanced_accuracy": 0.759546875403653,
+        "predicted_churn_rate": 0.35131298793470545,
+        "tn": 814,
+        "fp": 221,
+        "fn": 100,
+        "tp": 274
+      },
+      "cv_roc_auc_mean": 0.8474499629397076,
+      "oof_roc_auc": 0.8467896127948441,
+      "best_params": {
+        "classifier__n_estimators": 500,
+        "classifier__min_samples_split": 2,
+        "classifier__min_samples_leaf": 8,
+        "classifier__max_features": 0.3,
+        "classifier__max_depth": 8,
+        "classifier__class_weight": "balanced"
+      }
+    }
+  },
+  "top_3_predictors": [
+    {
+      "rank": 1,
+      "feature": "Contract",
+      "average_rank": 1.33,
+      "rf_rank": 1,
+      "lr_rank": 2,
+      "permutation_rank": 1,
+      "rf_impurity_importance_grouped": 0.2252,
+      "lr_total_abs_coefficient_grouped": 2.1742,
+      "permutation_importance_roc_auc": 0.0475
+    },
+    {
+      "rank": 2,
+      "feature": "InternetService",
+      "average_rank": 2.33,
+      "rf_rank": 3,
+      "lr_rank": 1,
+      "permutation_rank": 3,
+      "rf_impurity_importance_grouped": 0.1218,
+      "lr_total_abs_coefficient_grouped": 2.7497,
+      "permutation_importance_roc_auc": 0.0299
+    },
+    {
+      "rank": 3,
+      "feature": "tenure",
+      "average_rank": 3.67,
+      "rf_rank": 2,
+      "lr_rank": 7,
+      "permutation_rank": 2,
+      "rf_impurity_importance_grouped": 0.1953,
+      "lr_total_abs_coefficient_grouped": 1.1845,
+      "permutation_importance_roc_auc": 0.0432
+    }
+  ],
+  "top_positive_lr_drivers": [
+    {
+      "feature": "InternetService_Fiber optic",
+      "coefficient": 2.3984
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "coefficient": 0.8924
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "coefficient": 0.867
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "coefficient": 0.562
+    },
+    {
+      "feature": "TotalCharges",
+      "coefficient": 0.5204
+    }
+  ],
+  "top_negative_lr_drivers": [
+    {
+      "feature": "MonthlyCharges",
+      "coefficient": -1.9724
+    },
+    {
+      "feature": "Contract_Two year",
+      "coefficient": -1.446
+    },
+    {
+      "feature": "tenure",
+      "coefficient": -1.1845
+    },
+    {
+      "feature": "MultipleLines_No phone service",
+      "coefficient": -1.1639
+    },
+    {
+      "feature": "Contract_One year",
+      "coefficient": -0.7283
+    }
+  ],
+  "consensus_top_10": [
+    {
+      "consensus_rank": 1,
+      "raw_feature": "Contract",
+      "average_rank": 1.33,
+      "rf_rank": 1,
+      "lr_rank": 2,
+      "permutation_rank": 1,
+      "rf_impurity_importance": 0.2252,
+      "lr_total_abs_coefficient": 2.1742,
+      "permutation_importance_roc_auc": 0.0475
+    },
+    {
+      "consensus_rank": 2,
+      "raw_feature": "InternetService",
+      "average_rank": 2.33,
+      "rf_rank": 3,
+      "lr_rank": 1,
+      "permutation_rank": 3,
+      "rf_impurity_importance": 0.1218,
+      "lr_total_abs_coefficient": 2.7497,
+      "permutation_importance_roc_auc": 0.0299
+    },
+    {
+      "consensus_rank": 3,
+      "raw_feature": "tenure",
+      "average_rank": 3.67,
+      "rf_rank": 2,
+      "lr_rank": 7,
+      "permutation_rank": 2,
+      "rf_impurity_importance": 0.1953,
+      "lr_total_abs_coefficient": 1.1845,
+      "permutation_importance_roc_auc": 0.0432
+    },
+    {
+      "consensus_rank": 4,
+      "raw_feature": "MonthlyCharges",
+      "average_rank": 5.33,
+      "rf_rank": 6,
+      "lr_rank": 3,
+      "permutation_rank": 7,
+      "rf_impurity_importance": 0.0758,
+      "lr_total_abs_coefficient": 1.9724,
+      "permutation_importance_roc_auc": 0.0014
+    },
+    {
+      "consensus_rank": 5,
+      "raw_feature": "TotalCharges",
+      "average_rank": 5.67,
+      "rf_rank": 4,
+      "lr_rank": 9,
+      "permutation_rank": 4,
+      "rf_impurity_importance": 0.1157,
+      "lr_total_abs_coefficient": 0.5204,
+      "permutation_importance_roc_auc": 0.0166
+    },
+    {
+      "consensus_rank": 6,
+      "raw_feature": "PaymentMethod",
+      "average_rank": 7.33,
+      "rf_rank": 5,
+      "lr_rank": 12,
+      "permutation_rank": 5,
+      "rf_impurity_importance": 0.076,
+      "lr_total_abs_coefficient": 0.449,
+      "permutation_importance_roc_auc": 0.004
+    },
+    {
+      "consensus_rank": 7,
+      "raw_feature": "StreamingMovies",
+      "average_rank": 7.33,
+      "rf_rank": 9,
+      "lr_rank": 5,
+      "permutation_rank": 8,
+      "rf_impurity_importance": 0.0212,
+      "lr_total_abs_coefficient": 1.2438,
+      "permutation_importance_roc_auc": 0.001
+    },
+    {
+      "consensus_rank": 8,
+      "raw_feature": "MultipleLines",
+      "average_rank": 9.0,
+      "rf_rank": 14,
+      "lr_rank": 4,
+      "permutation_rank": 9,
+      "rf_impurity_importance": 0.0093,
+      "lr_total_abs_coefficient": 1.7259,
+      "permutation_importance_roc_auc": 0.001
+    },
+    {
+      "consensus_rank": 9,
+      "raw_feature": "OnlineSecurity",
+      "average_rank": 9.67,
+      "rf_rank": 7,
+      "lr_rank": 11,
+      "permutation_rank": 11,
+      "rf_impurity_importance": 0.0343,
+      "lr_total_abs_coefficient": 0.4509,
+      "permutation_importance_roc_auc": 0.001
+    },
+    {
+      "consensus_rank": 10,
+      "raw_feature": "StreamingTV",
+      "average_rank": 10.0,
+      "rf_rank": 12,
+      "lr_rank": 6,
+      "permutation_rank": 12,
+      "rf_impurity_importance": 0.0178,
+      "lr_total_abs_coefficient": 1.2184,
+      "permutation_importance_roc_auc": 0.0007
+    }
+  ],
+  "figures": [
+    "reports\\figures\\17_confusion_matrix_logistic_regression.png",
+    "reports\\figures\\18_confusion_matrix_random_forest.png",
+    "reports\\figures\\19_roc_curves.png",
+    "reports\\figures\\20_model_comparison.png",
+    "reports\\figures\\13_feature_importance_random_forest.png",
+    "reports\\figures\\14_feature_importance_logistic_regression.png",
+    "reports\\figures\\15_feature_importance_permutation.png",
+    "reports\\figures\\16_consensus_feature_importance.png",
+    "reports\\figures\\21_threshold_sensitivity_random_forest.png"
+  ],
+  "files": {
+    "model_comparison_csv": "reports/metrics/model_comparison.csv",
+    "model_comparison_markdown": "reports/metrics/model_comparison.md",
+    "classification_report_logistic_regression": "reports/metrics/classification_report_logistic_regression.txt",
+    "classification_report_random_forest": "reports/metrics/classification_report_random_forest.txt",
+    "test_predictions": "reports/metrics/test_predictions.csv",
+    "feature_importance_consensus": "reports/metrics/feature_importance_consensus.csv",
+    "feature_importance_random_forest": "reports/metrics/feature_importance_random_forest.csv",
+    "logistic_regression_coefficients": "reports/metrics/logistic_regression_coefficients.csv",
+    "feature_importance_permutation": "reports/metrics/feature_importance_permutation.csv",
+    "threshold_sensitivity": "reports/metrics/threshold_sensitivity_test.csv"
+  }
+}

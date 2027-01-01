@@ -1,0 +1,30 @@
+dimension,dimension_label,segment,customers,churned,retained,churn_rate_pct
+gender,Gender,Female,3488,939,2549,26.92
+gender,Gender,Male,3555,930,2625,26.16
+senior_citizen,Senior citizen status,Senior,1142,476,666,41.68
+senior_citizen,Senior citizen status,Non-senior,5901,1393,4508,23.61
+contract,Contract type,Month-to-month,3875,1655,2220,42.71
+contract,Contract type,One year,1473,166,1307,11.27
+contract,Contract type,Two year,1695,48,1647,2.83
+payment_method,Payment method,Electronic check,2365,1071,1294,45.29
+payment_method,Payment method,Mailed check,1612,308,1304,19.11
+payment_method,Payment method,Bank transfer (automatic),1544,258,1286,16.71
+payment_method,Payment method,Credit card (automatic),1522,232,1290,15.24
+internet_service,Internet service,Fiber optic,3096,1297,1799,41.89
+internet_service,Internet service,DSL,2421,459,1962,18.96
+internet_service,Internet service,No,1526,113,1413,7.4
+tenure_band,Tenure band,0-12 mo,2186,1037,1149,47.44
+tenure_band,Tenure band,13-24 mo,1024,294,730,28.71
+tenure_band,Tenure band,25-36 mo,832,180,652,21.63
+tenure_band,Tenure band,37-48 mo,762,145,617,19.03
+tenure_band,Tenure band,49-60 mo,832,120,712,14.42
+tenure_band,Tenure band,61-72 mo,1407,93,1314,6.61
+monthly_charges_band,Monthly charges band,Under $35,1731,188,1543,10.86
+monthly_charges_band,Monthly charges band,$35-$64.99,1408,326,1082,23.15
+monthly_charges_band,Monthly charges band,$65-$94.99,2596,933,1663,35.94
+monthly_charges_band,Monthly charges band,$95+,1308,422,886,32.26
+total_charges_band,Total charges band,$0-$265,1409,645,764,45.78
+total_charges_band,Total charges band,$266-$939,1408,407,1001,28.91
+total_charges_band,Total charges band,"$940-$2,043",1409,294,1115,20.87
+total_charges_band,Total charges band,"$2,044-$4,471",1408,324,1084,23.01
+total_charges_band,Total charges band,"$4,472-$8,685",1409,199,1210,14.12

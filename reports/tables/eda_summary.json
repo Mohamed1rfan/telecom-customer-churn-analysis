@@ -1,0 +1,291 @@
+{
+  "overall": {
+    "customers": 7043,
+    "retained": 5174,
+    "churned": 1869,
+    "churn_rate_pct": 26.54
+  },
+  "churn_rate_by": {
+    "gender": {
+      "Female": {
+        "customers": 3488,
+        "churned": 939,
+        "retained": 2549,
+        "churn_rate_pct": 26.92
+      },
+      "Male": {
+        "customers": 3555,
+        "churned": 930,
+        "retained": 2625,
+        "churn_rate_pct": 26.16
+      }
+    },
+    "senior_citizen": {
+      "Senior": {
+        "customers": 1142,
+        "churned": 476,
+        "retained": 666,
+        "churn_rate_pct": 41.68
+      },
+      "Non-senior": {
+        "customers": 5901,
+        "churned": 1393,
+        "retained": 4508,
+        "churn_rate_pct": 23.61
+      }
+    },
+    "contract": {
+      "Month-to-month": {
+        "customers": 3875,
+        "churned": 1655,
+        "retained": 2220,
+        "churn_rate_pct": 42.71
+      },
+      "One year": {
+        "customers": 1473,
+        "churned": 166,
+        "retained": 1307,
+        "churn_rate_pct": 11.27
+      },
+      "Two year": {
+        "customers": 1695,
+        "churned": 48,
+        "retained": 1647,
+        "churn_rate_pct": 2.83
+      }
+    },
+    "payment_method": {
+      "Electronic check": {
+        "customers": 2365,
+        "churned": 1071,
+        "retained": 1294,
+        "churn_rate_pct": 45.29
+      },
+      "Mailed check": {
+        "customers": 1612,
+        "churned": 308,
+        "retained": 1304,
+        "churn_rate_pct": 19.11
+      },
+      "Bank transfer (automatic)": {
+        "customers": 1544,
+        "churned": 258,
+        "retained": 1286,
+        "churn_rate_pct": 16.71
+      },
+      "Credit card (automatic)": {
+        "customers": 1522,
+        "churned": 232,
+        "retained": 1290,
+        "churn_rate_pct": 15.24
+      }
+    },
+    "internet_service": {
+      "Fiber optic": {
+        "customers": 3096,
+        "churned": 1297,
+        "retained": 1799,
+        "churn_rate_pct": 41.89
+      },
+      "DSL": {
+        "customers": 2421,
+        "churned": 459,
+        "retained": 1962,
+        "churn_rate_pct": 18.96
+      },
+      "No": {
+        "customers": 1526,
+        "churned": 113,
+        "retained": 1413,
+        "churn_rate_pct": 7.4
+      }
+    },
+    "tenure_band": {
+      "0-12 mo": {
+        "customers": 2186,
+        "churned": 1037,
+        "retained": 1149,
+        "churn_rate_pct": 47.44
+      },
+      "13-24 mo": {
+        "customers": 1024,
+        "churned": 294,
+        "retained": 730,
+        "churn_rate_pct": 28.71
+      },
+      "25-36 mo": {
+        "customers": 832,
+        "churned": 180,
+        "retained": 652,
+        "churn_rate_pct": 21.63
+      },
+      "37-48 mo": {
+        "customers": 762,
+        "churned": 145,
+        "retained": 617,
+        "churn_rate_pct": 19.03
+      },
+      "49-60 mo": {
+        "customers": 832,
+        "churned": 120,
+        "retained": 712,
+        "churn_rate_pct": 14.42
+      },
+      "61-72 mo": {
+        "customers": 1407,
+        "churned": 93,
+        "retained": 1314,
+        "churn_rate_pct": 6.61
+      }
+    },
+    "monthly_charges_band": {
+      "Under $35": {
+        "customers": 1731,
+        "churned": 188,
+        "retained": 1543,
+        "churn_rate_pct": 10.86
+      },
+      "$35-$64.99": {
+        "customers": 1408,
+        "churned": 326,
+        "retained": 1082,
+        "churn_rate_pct": 23.15
+      },
+      "$65-$94.99": {
+        "customers": 2596,
+        "churned": 933,
+        "retained": 1663,
+        "churn_rate_pct": 35.94
+      },
+      "$95+": {
+        "customers": 1308,
+        "churned": 422,
+        "retained": 886,
+        "churn_rate_pct": 32.26
+      }
+    },
+    "total_charges_band": {
+      "$0-$265": {
+        "customers": 1409,
+        "churned": 645,
+        "retained": 764,
+        "churn_rate_pct": 45.78
+      },
+      "$266-$939": {
+        "customers": 1408,
+        "churned": 407,
+        "retained": 1001,
+        "churn_rate_pct": 28.91
+      },
+      "$940-$2,043": {
+        "customers": 1409,
+        "churned": 294,
+        "retained": 1115,
+        "churn_rate_pct": 20.87
+      },
+      "$2,044-$4,471": {
+        "customers": 1408,
+        "churned": 324,
+        "retained": 1084,
+        "churn_rate_pct": 23.01
+      },
+      "$4,472-$8,685": {
+        "customers": 1409,
+        "churned": 199,
+        "retained": 1210,
+        "churn_rate_pct": 14.12
+      }
+    }
+  },
+  "summary_stats": {
+    "tenure": {
+      "mean": 32.37,
+      "median": 29.0,
+      "q1": 9.0,
+      "q3": 55.0,
+      "min": 0,
+      "max": 72,
+      "churner_median": 10.0,
+      "retained_median": 38.0,
+      "churner_mean": 17.98,
+      "retained_mean": 37.57
+    },
+    "monthly_charges": {
+      "mean": 64.76,
+      "median": 70.35,
+      "min": 18.25,
+      "max": 118.75,
+      "churner_mean": 74.44,
+      "retained_mean": 61.27,
+      "churner_median": 79.65,
+      "retained_median": 64.43
+    },
+    "total_charges": {
+      "mean": 2279.73,
+      "median": 1394.55,
+      "min": 0.0,
+      "max": 8684.8,
+      "churner_median": 703.55,
+      "retained_median": 1679.53
+    }
+  },
+  "correlations": {
+    "matrix": {
+      "SeniorCitizen": {
+        "SeniorCitizen": 1.0,
+        "tenure": 0.0166,
+        "MonthlyCharges": 0.2202,
+        "TotalCharges": 0.103,
+        "Churn (Yes=1)": 0.1509
+      },
+      "tenure": {
+        "SeniorCitizen": 0.0166,
+        "tenure": 1.0,
+        "MonthlyCharges": 0.2479,
+        "TotalCharges": 0.8262,
+        "Churn (Yes=1)": -0.3522
+      },
+      "MonthlyCharges": {
+        "SeniorCitizen": 0.2202,
+        "tenure": 0.2479,
+        "MonthlyCharges": 1.0,
+        "TotalCharges": 0.6512,
+        "Churn (Yes=1)": 0.1934
+      },
+      "TotalCharges": {
+        "SeniorCitizen": 0.103,
+        "tenure": 0.8262,
+        "MonthlyCharges": 0.6512,
+        "TotalCharges": 1.0,
+        "Churn (Yes=1)": -0.1983
+      },
+      "Churn (Yes=1)": {
+        "SeniorCitizen": 0.1509,
+        "tenure": -0.3522,
+        "MonthlyCharges": 0.1934,
+        "TotalCharges": -0.1983,
+        "Churn (Yes=1)": 1.0
+      }
+    },
+    "with_churn": {
+      "SeniorCitizen": 0.1509,
+      "tenure": -0.3522,
+      "MonthlyCharges": 0.1934,
+      "TotalCharges": -0.1983
+    }
+  },
+  "figures": [
+    "reports\\figures\\01_churn_distribution.png",
+    "reports\\figures\\02_churn_by_gender.png",
+    "reports\\figures\\03_churn_by_senior_citizen.png",
+    "reports\\figures\\04_churn_by_contract.png",
+    "reports\\figures\\05_churn_by_payment_method.png",
+    "reports\\figures\\06_churn_by_internet_service.png",
+    "reports\\figures\\07_churn_by_tenure.png",
+    "reports\\figures\\08_churn_by_monthly_charges.png",
+    "reports\\figures\\09_churn_by_total_charges.png",
+    "reports\\figures\\10_correlation_heatmap.png",
+    "reports\\figures\\11_tenure_distribution.png",
+    "reports\\figures\\12_monthly_charges_distribution.png"
+  ]
+}

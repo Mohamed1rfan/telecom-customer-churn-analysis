@@ -1,0 +1,31 @@
+rank,feature,raw_feature,importance
+1,tenure,tenure,0.1952587413228076
+2,Contract_Two year,Contract,0.16182660026430803
+3,TotalCharges,TotalCharges,0.11569977113702652
+4,InternetService_Fiber optic,InternetService,0.10911198007760811
+5,MonthlyCharges,MonthlyCharges,0.07582124505300321
+6,PaymentMethod_Electronic check,PaymentMethod,0.06838363025100105
+7,Contract_One year,Contract,0.06333650194229389
+8,OnlineSecurity_Yes,OnlineSecurity,0.022075679274339816
+9,DeviceProtection_No internet service,DeviceProtection,0.01710762988473501
+10,TechSupport_Yes,TechSupport,0.016743064385734596
+11,TechSupport_No internet service,TechSupport,0.013232315355441945
+12,InternetService_No,InternetService,0.012737182299511493
+13,OnlineSecurity_No internet service,OnlineSecurity,0.012213576344544423
+14,StreamingMovies_No internet service,StreamingMovies,0.012170883160902715
+15,PaperlessBilling_Yes,PaperlessBilling,0.01198599846662956
+16,OnlineBackup_No internet service,OnlineBackup,0.01148043504632608
+17,StreamingTV_No internet service,StreamingTV,0.010735996511122087
+18,StreamingMovies_Yes,StreamingMovies,0.009037346909759568
+19,OnlineBackup_Yes,OnlineBackup,0.008359957790220581
+20,gender_Male,gender,0.007271878552525491
+21,StreamingTV_Yes,StreamingTV,0.007093601005318708
+22,MultipleLines_Yes,MultipleLines,0.00692848655552518
+23,Dependents_Yes,Dependents,0.005603372679677137
+24,Partner_Yes,Partner,0.004939126524746122
+25,SeniorCitizen_1,SeniorCitizen,0.004431445976598176
+26,PaymentMethod_Mailed check,PaymentMethod,0.0042042089778534615
+27,DeviceProtection_Yes,DeviceProtection,0.003521897211601829
+28,PaymentMethod_Credit card (automatic),PaymentMethod,0.003370984865771066
+29,PhoneService_Yes,PhoneService,0.0029740745306315146
+30,MultipleLines_No phone service,MultipleLines,0.002342387642435026

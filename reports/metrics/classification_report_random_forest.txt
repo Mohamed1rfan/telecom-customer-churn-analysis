@@ -1,0 +1,11 @@
+Classification Report - Random Forest
+Threshold: 0.56 | Test rows: 1,409 | Random state: 42
+
+               precision    recall  f1-score   support
+
+Retained (No)     0.8906    0.7865    0.8353      1035
+Churned (Yes)     0.5535    0.7326    0.6306       374
+
+     accuracy                         0.7722      1409
+    macro avg     0.7221    0.7595    0.7330      1409
+ weighted avg     0.8011    0.7722    0.7810      1409

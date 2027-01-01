@@ -1,0 +1,42 @@
+[
+  {
+    "model_key": "logistic_regression",
+    "model": "Logistic Regression",
+    "threshold": 0.6,
+    "accuracy": 0.7629524485450674,
+    "precision": 0.5408163265306123,
+    "recall": 0.7085561497326203,
+    "f1_score": 0.6134259259259259,
+    "roc_auc": 0.8407889638068667,
+    "specificity": 0.782608695652174,
+    "balanced_accuracy": 0.745582422692397,
+    "predicted_churn_rate": 0.34776437189496096,
+    "tn": 810,
+    "fp": 225,
+    "fn": 109,
+    "tp": 265,
+    "cv_roc_auc": 0.8461959537729339,
+    "oof_roc_auc": 0.8457037673294489,
+    "oof_f1_at_threshold": 0.6372519988155168
+  },
+  {
+    "model_key": "random_forest",
+    "model": "Random Forest",
+    "threshold": 0.56,
+    "accuracy": 0.7721788502484032,
+    "precision": 0.5535353535353535,
+    "recall": 0.732620320855615,
+    "f1_score": 0.6306098964326813,
+    "roc_auc": 0.845181999018316,
+    "specificity": 0.7864734299516908,
+    "balanced_accuracy": 0.759546875403653,
+    "predicted_churn_rate": 0.35131298793470545,
+    "tn": 814,
+    "fp": 221,
+    "fn": 100,
+    "tp": 274,
+    "cv_roc_auc": 0.8474499629397076,
+    "oof_roc_auc": 0.8467896127948441,
+    "oof_f1_at_threshold": 0.6411901983663943
+  }
+]
